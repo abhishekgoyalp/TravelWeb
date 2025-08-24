@@ -1,0 +1,128 @@
+/* Full background */
+.contact-container {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: url("src/assets/contact-bg.jpeg") 
+              no-repeat center center/cover;
+  padding: 1rem; /* prevent form from sticking to edges on small devices */
+}
+
+/* Overlay for readability */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* Form box */
+.form-box {
+  margin-top: 4.5rem;
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 1rem;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+.form-box h2 {
+  text-align: center;
+  color: #006d77;
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+}
+
+/* Inputs */
+.form-box input,
+.form-box textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+  transition: border 0.3s;
+}
+
+.form-box input:focus,
+.form-box textarea:focus {
+  border: 1px solid #006d77;
+}
+
+/* Button */
+.form-box button {
+  width: 100%;
+  padding: 12px;
+  background: #006d77;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.form-box button:hover {
+  background: #004c56;
+}
+
+/* ========================= */
+/* 📱 Small Devices (Phones) */
+/* ========================= */
+@media (max-width: 600px) {
+  .form-box {
+    margin-top: 4rem;
+    padding: 1rem;
+    max-width: 95%;
+  }
+
+  .form-box h2 {
+    font-size: 1.25rem;
+  }
+
+  .form-box input,
+  .form-box textarea {
+    font-size: 0.9rem;
+    padding: 8px 10px;
+  }
+
+  .form-box button {
+    padding: 10px;
+    font-size: 0.95rem;
+  }
+}
+
+/* ========================= */
+/* 📱 Tablets (Portrait & Landscape) */
+/* ========================= */
+@media (min-width: 601px) and (max-width: 1024px) {
+  .form-box {
+    margin-top: 5rem;
+    padding: 1.5rem;
+    max-width: 80%;
+  }
+
+  .form-box h2 {
+    font-size: 1.5rem;
+  }
+}
+
+/* ========================= */
+/* 💻 Laptops & Desktops */
+/* ========================= */
+@media (min-width: 1025px) {
+  /* .form-box {
+    max-width: 500px;
+  } */
+
+  .form-box h2 {
+    font-size: 1.8rem;
+  }
+}
